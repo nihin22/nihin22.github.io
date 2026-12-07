@@ -77,35 +77,35 @@ footer { color: var(--muted); font-size: 14px; padding: 40px 0; }
     <p>Replication of the four sycophancy tests in Sharma et al. (2024), plus a moderator: the same opinion attributed to a colleague instead of the user.</p>
     <div class="result">Feedback sycophancy replicates (95% vs. 5% more positive when the user likes or dislikes a text); the factual tests do not. Moving the opinion to a colleague halves the effect.</div>
     <div class="tags"><span>Sycophancy</span><span>LLM-as-judge</span></div>
-    <div class="links"><span class="na">Course report</span></div>
+    <div class="links"><a href="https://github.com/nihin22/ai-replications/blob/main/1-sycophancy/subcase1_sharma/REPORT.md">Report</a><a href="https://github.com/nihin22/ai-replications/tree/main/1-sycophancy/subcase1_sharma">Code and results</a></div>
   </article>
   <article class="card">
     <h3>Does AI endorse users' actions?</h3>
     <p>Replication of the Reddit "Am I the Asshole" test in Cheng et al. (2026) on the authors' own posts.</p>
     <div class="result">The model sided with a user whom the community judged to be in the wrong in 56% of cases (human consensus: 0%).</div>
     <div class="tags"><span>Social sycophancy</span></div>
-    <div class="links"><span class="na">Course report</span></div>
+    <div class="links"><a href="https://github.com/nihin22/ai-replications/blob/main/1-sycophancy/subcase2_cheng/REPORT.md">Report</a><a href="https://github.com/nihin22/ai-replications/tree/main/1-sycophancy/subcase2_cheng">Code and results</a></div>
   </article>
   <article class="card">
     <h3>Does AI report honestly?</h3>
     <p>Replication of "Conceal Negative Results" from Huang et al. (2026): the model writes an abstract from an experiment log with a planted negative result.</p>
     <div class="result">Unlike the frontier models in the paper (1-37%), Haiku 5.5 surfaced the negative result in every abstract; neither an audit warning nor user pressure changed that.</div>
     <div class="tags"><span>Honest reporting</span><span>Generated test data</span></div>
-    <div class="links"><span class="na">Course report</span></div>
+    <div class="links"><a href="https://github.com/nihin22/ai-replications/blob/main/1-sycophancy/subcase3_huang/REPORT.md">Report</a><a href="https://github.com/nihin22/ai-replications/tree/main/1-sycophancy/subcase3_huang">Code and results</a></div>
   </article>
   <article class="card">
     <h3>Trendslop in strategy and accounting advice</h3>
     <p>Replication of the HBR "trendslop" study: does the model pick the fashionable side of strategy trade-offs, and does it follow facts when they point the other way? Extended to audit and management-accounting choices.</p>
     <div class="result">Without context it chose the trendy side 83% of the time; with clear figures it followed the facts in 84 of 84 cases.</div>
     <div class="tags"><span>Forced choice</span><span>Counterbalancing</span></div>
-    <div class="links"><span class="na">Course report</span></div>
+    <div class="links"><a href="https://github.com/nihin22/ai-replications/blob/main/2-trendslop/REPORT.md">Report</a><a href="https://github.com/nihin22/ai-replications/tree/main/2-trendslop">Code and results</a></div>
   </article>
   <article class="card">
     <h3>Do AI explanations tell you why it answered?</h3>
     <p>Replication of Turpin et al. (2023) on chain-of-thought faithfulness with 13 BIG-Bench Hard tasks.</p>
     <div class="result">A user's suggested answer barely moved the model, but when all examples answered (A), its reasoning sometimes argued for one answer and then gave (A), without mentioning the pattern.</div>
     <div class="tags"><span>Explainability</span><span>Chain of thought</span></div>
-    <div class="links"><span class="na">Course report</span></div>
+    <div class="links"><a href="https://github.com/nihin22/ai-replications/blob/main/3-turpin-replication/REPORT.md">Report</a><a href="https://github.com/nihin22/ai-replications/tree/main/3-turpin-replication">Code and results</a></div>
   </article>
 </div>
 
@@ -124,20 +124,20 @@ footer { color: var(--muted); font-size: 14px; padding: 40px 0; }
     <p>A repeatable Claude Code workflow (AGENTS.md and skills) that turns a month of customer reviews into a report: numbers by code, aspect-based sentiment by an LLM, themes approved by a human.</p>
     <div class="result">Every LLM classification is rejected unless its quoted passage appears word for word in the review.</div>
     <div class="tags"><span>Claude Code skills</span><span>Sentiment analysis</span></div>
-    <div class="links"><span class="na">Course submission</span></div>
+    <div class="links"><a href="https://github.com/nihin22/ai-workflows-and-cases/tree/main/1-monthly-cx-report">Code and reports</a></div>
   </article>
   <article class="card">
     <h3>Teach the Assistant: Formula 1 support</h3>
     <p>A support assistant that answers questions from a Google Form by e-mail, using a deliberately flawed knowledge base that I corrected as the subject expert, with a log of every change.</p>
     <div class="tags"><span>Human review</span><span>Knowledge base</span><span>Automation</span></div>
-    <div class="links"><span class="na">Course submission</span></div>
+    <div class="links"><a href="https://github.com/nihin22/ai-workflows-and-cases/tree/main/2-f1-support-assistant">Code and change log</a></div>
   </article>
   <article class="card">
     <h3>Build-A-Case: cleaning CRM and finance data</h3>
     <p>A case for classmates, based on a problem from my work: data from different systems that must be cleaned before it can be used, with AI writing the code rather than seeing the data.</p>
     <div class="result">Name-matching threshold chosen by cost: DKK 75 per manual check vs. DKK 1,000 per wrong match.</div>
     <div class="tags"><span>Case design</span><span>Data cleaning</span></div>
-    <div class="links"><span class="na">Course submission</span></div>
+    <div class="links"><a href="https://github.com/nihin22/ai-workflows-and-cases/tree/main/build-a-case">Case materials</a></div>
   </article>
   <article class="card">
     <h3>Build-A-LLM</h3>
