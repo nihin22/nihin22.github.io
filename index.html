@@ -46,7 +46,7 @@ footer { color: var(--muted); font-size: 14px; padding: 40px 0; }
   <p>Projects I have built with AI, mostly for accounting, audit and finance data. Most were made in the course
      AI in Accounting and Business (SDU, autumn 2026), working with Claude Code, Gemini and other tools; some are my own.
      A common thread: let AI write the code or do the reading, but keep the numbers in deterministic code that can be checked.</p>
-  <nav><a href="#own">Own projects</a><a href="#a3">Research replications</a><a href="#a2">Workflows and cases</a><a href="#a1">Applied AI cases</a><a href="#da">Data analytics</a></nav>
+  <nav><a href="#own">Own projects</a><a href="#a3">Research replications</a><a href="#a2">Workflows and cases</a><a href="#a1">Applied AI cases</a></nav>
 </header>
 
 <h2 id="own">Own projects</h2>
@@ -168,40 +168,27 @@ footer { color: var(--muted); font-size: 14px; padding: 40px 0; }
     <p>Four ways to read 50 PDF invoices: rules, a cheap LLM, an expensive LLM and a hybrid with accounting checks.</p>
     <div class="result">Rules and the two LLMs got 9-14 of 50 invoices fully correct; the hybrid, which recomputes VAT and totals, reached 50 of 50 on this set.</div>
     <div class="tags"><span>Document extraction</span><span>Cost comparison</span></div>
-    <div class="links"><span class="na">Course submission</span></div>
+    <div class="links"><a href="https://github.com/nihin22/ai-applied-cases/blob/main/1-invoice-extraction/REPORT.md">Report</a><a href="https://github.com/nihin22/ai-applied-cases/tree/main/1-invoice-extraction">Code and results</a></div>
   </article>
   <article class="card">
     <h3>Machine learning cases</h3>
     <p>Counting sheep in images, finding empty shelf space (LLM vs. a trained detector) and predicting hotel cancellations in Orange.</p>
     <div class="result">Random Forest predicted cancellations best (AUC 0.877); the trained detector was recommended over the LLM for shelves.</div>
     <div class="tags"><span>Computer vision</span><span>Classification</span></div>
-    <div class="links"><span class="na">Course submission</span></div>
+    <div class="links"><a href="https://github.com/nihin22/ai-applied-cases/tree/main/2-ml-cases">Code and results</a></div>
   </article>
   <article class="card">
     <h3>Do fancier annual reports go with higher profit?</h3>
     <p>An LLM rated the visual design of 115 Danish companies' annual reports; the ratings were regressed on profit.</p>
     <div class="result">No clear association (p = 0.088, R² = 0.025), and a correlation in any case, not a cause.</div>
     <div class="tags"><span>LLM as rater</span><span>Regression</span></div>
-    <div class="links"><span class="na">Course submission</span></div>
+    <div class="links"><a href="https://github.com/nihin22/ai-applied-cases/blob/main/3-annual-reports/short_answer.md">Result</a><a href="https://github.com/nihin22/ai-applied-cases/tree/main/3-annual-reports">Code</a></div>
   </article>
   <article class="card">
     <h3>Should I evolve?</h3>
     <p>A small website built with AI in under an hour that compares Pokemon stats before and after evolving.</p>
     <div class="tags"><span>Rapid prototyping</span></div>
     <div class="links"><a href="https://nihin22.github.io/Pokemon/">Website</a><a href="https://github.com/nihin22/Pokemon">Code</a></div>
-  </article>
-</div>
-
-<h2 id="da">Data analytics</h2>
-<p class="sub">Data Analytics in Accounting.</p>
-<div class="grid">
-  <article class="card">
-    <h3>Who books a slot and never comes?</h3>
-    <p>SQL analysis of a museum's timed-ticket data for its head of visitor services: how many booked tickets go unused, which bookings, and whether visitors keep their slot.
-       Built with AI assistance and checked by three AI reviewers (data auditor, examiner, stakeholder).</p>
-    <div class="result">Free bookings were left unused more than three times as often as paid ones, which pointed to reminders rather than overbooking.</div>
-    <div class="tags"><span>SQL</span><span>Data cleaning</span><span>Stakeholder analysis</span></div>
-    <div class="links"><span class="na">Exam submission</span></div>
   </article>
 </div>
 
